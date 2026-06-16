@@ -16,10 +16,10 @@ Welcome to the batang wiki!
 
 ---
 
-- [[API 명세서|Home/API-명세서]]
-- [[ERD 설계서|Home/ERD-설계서]]
+- [[API 명세서]]
+- [[ERD 설계서]]
 
 ---
 
-- [[Git 컨벤션|Home/깃-컨벤션]]
-- [[코드 컨벤션|Home/코드-컨벤션]]
+- [[Git 컨벤션]]
+- [[코드 컨벤션]]
