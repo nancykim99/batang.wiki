@@ -17,7 +17,7 @@ Welcome to the batang wiki!
 ---
 
 - [[API 명세서]]
-- [[ERD 설계서]]
+- [[ERD 명세서]]
 
 ---
 
